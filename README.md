@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm Chamanoy
 
-<!--
-**chamanoy05/chamanoy05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an MSc Data Science student at Sapienza University of Rome, with a background in Economics.
 
-Here are some ideas to get you started:
+I'm looking for a paid internship or part-time role in data science, data analytics or machine learning, on-site or remote.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+Document Retrieval Challenge: finding the most relevant documents for a search query (Python, scikit-learn).
+Financial Crisis Prediction: my BSc thesis, on 150 years of data from 18 economies (R, tidymodels).
+Clustering: K-Means, DBSCAN, agglomerative clustering and Gaussian mixtures (Python).
+Tools
+
+Python, SQL, R, scikit-learn, XGBoost, Pandas, Power BI, Tableau, Excel
+
+Contact
+
+LinkedIn | chamanoysotvoldiyeva@gmail.com
