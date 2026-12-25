@@ -14,4 +14,4 @@ Python, SQL, R, scikit-learn, XGBoost, Pandas, Power BI, Tableau, Excel
 
 Contact
 
-LinkedIn | chamanoysotvoldiyeva@gmail.com
+https://www.linkedin.com/in/chamanoysotvoldiyeva/ | chamanoysotvoldiyeva@gmail.com
